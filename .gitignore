@@ -1,0 +1,9 @@
+.venv
+*.db
+*.log
+*.sqlite
+__pycache__/
+.ipynb_checkpoints/
+# Ignore environment variable files
+.env
+.env.*.local
